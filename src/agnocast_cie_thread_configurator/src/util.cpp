@@ -83,11 +83,7 @@ std::map<std::string, std::string> get_hardware_info()
 
 size_t get_default_domain_id()
 {
-  const char * env_value = std::getenv("ROS_DOMAIN_ID");
-  if (env_value != nullptr) {
-    return static_cast<size_t>(std::stoul(env_value));
-  }
-  return 0;  // default domain ID
+  return static_cast<size_t>(agnocast::get_ros_domaind_id());
 }
 
 rclcpp::Node::SharedPtr create_node_for_domain(size_t domain_id)
