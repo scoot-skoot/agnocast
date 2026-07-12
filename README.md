@@ -207,6 +207,7 @@ If you encounter `mq_open failed: No space left on device`, the system has reach
 
 ## Documents
 
+- [Understanding Agnocast (developer guide)](./docs/understanding_agnocast.md) — architecture overview, data path, repo map, and learning resources
 - [shared memory](./docs/shared_memory.md)
 - [message queue](./docs/message_queue.md)
 - [Autoware integration](./docs/autoware_integration.md)
